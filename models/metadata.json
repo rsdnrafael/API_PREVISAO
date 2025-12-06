@@ -1,0 +1,12 @@
+{
+  "model_version": "rf-100-v1",
+  "n_features": 6,
+  "feature_names": [
+    "area",
+    "quartos",
+    "banheiros",
+    "idade",
+    "bairro_score",
+    "dist_centro"
+  ]
+}

@@ -1,0 +1,138 @@
+2025-12-05 16:46:56.014 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.38]
+2025-12-05 16:46:56.015 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.4750000000000005
+2025-12-05 16:47:02.358 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.38]
+2025-12-05 16:47:02.359 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.4750000000000005
+2025-12-05 16:47:08.054 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 16:47:08.055 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.476666666666667
+2025-12-05 16:47:36.565 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 16:47:36.566 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.476666666666667
+2025-12-05 16:48:16.786 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.37]
+2025-12-05 16:48:16.786 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.473333333333334
+2025-12-05 16:49:48.196 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.37]
+2025-12-05 16:49:48.196 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.473333333333334
+2025-12-05 17:05:21.772 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1417.33, 1447.1, 1342.23, 1318.05, 1316.79, 1311.31]
+2025-12-05 17:05:21.773 | INFO     | app.api:predict_endpoint:15 - Prediction result: 1358.8016666666665
+2025-12-05 17:07:12.735 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 17:07:12.736 | INFO     | app.api:predict_endpoint:15 - Prediction result: 1332.0733333333333
+2025-12-05 17:07:14.182 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 17:07:14.182 | INFO     | app.api:predict_endpoint:15 - Prediction result: 1332.0733333333333
+2025-12-05 17:07:19.520 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 17:07:19.520 | INFO     | app.api:predict_endpoint:15 - Prediction result: 1332.0733333333333
+2025-12-05 18:39:42.276 | INFO     | app.api:predict_endpoint:13 - Prediction request: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-12-05 18:39:42.276 | INFO     | app.api:predict_endpoint:15 - Prediction result: 0.0
+2025-12-05 18:39:58.403 | INFO     | app.api:predict_endpoint:13 - Prediction request: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-12-05 18:39:58.403 | INFO     | app.api:predict_endpoint:15 - Prediction result: 0.0
+2025-12-05 18:40:16.703 | INFO     | app.api:predict_endpoint:13 - Prediction request: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-12-05 18:40:16.704 | INFO     | app.api:predict_endpoint:15 - Prediction result: 0.0
+2025-12-05 18:59:14.861 | INFO     | app.api:predict_endpoint:13 - Prediction request: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-12-05 18:59:14.861 | INFO     | app.api:predict_endpoint:15 - Prediction result: 0.0
+2025-12-05 19:01:52.413 | INFO     | app.api:predict_endpoint:13 - Prediction request: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-12-05 19:01:52.413 | INFO     | app.api:predict_endpoint:15 - Prediction result: 0.0
+2025-12-05 19:14:55.316 | INFO     | app.api:predict_endpoint:13 - Prediction request: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+2025-12-05 19:14:55.316 | INFO     | app.api:predict_endpoint:15 - Prediction result: 0.0
+2025-12-05 19:15:02.732 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 19:15:02.732 | INFO     | app.api:predict_endpoint:15 - Prediction result: 1332.0733333333333
+2025-12-05 19:15:04.722 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 19:15:04.722 | INFO     | app.api:predict_endpoint:15 - Prediction result: 1332.0733333333333
+2025-12-05 20:12:30.773 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:12:30.791 | INFO     | app.api:predict_endpoint:15 - Prediction result: 384.61137377364497
+2025-12-05 20:12:51.723 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:12:51.742 | INFO     | app.api:predict_endpoint:15 - Prediction result: 384.6113737736448
+2025-12-05 20:13:10.522 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:13:10.540 | INFO     | app.api:predict_endpoint:15 - Prediction result: 384.61137377364497
+2025-12-05 20:13:12.515 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:13:12.532 | INFO     | app.api:predict_endpoint:15 - Prediction result: 384.61137377364486
+2025-12-05 20:13:15.631 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:13:15.648 | INFO     | app.api:predict_endpoint:15 - Prediction result: 384.6113737736448
+2025-12-05 20:13:49.938 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:13:49.966 | INFO     | app.api:predict_endpoint:15 - Prediction result: 384.61137377364497
+2025-12-05 20:49:35.806 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:35.825 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.632000000000001
+2025-12-05 20:49:37.073 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:37.090 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.631999999999997
+2025-12-05 20:49:38.191 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:38.208 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.631999999999997
+2025-12-05 20:49:38.875 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:38.895 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.631999999999998
+2025-12-05 20:49:39.559 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:39.577 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.632
+2025-12-05 20:49:40.996 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:41.013 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.631999999999997
+2025-12-05 20:49:41.996 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-05 20:49:42.029 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.631999999999998
+2025-12-05 20:50:15.809 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:15.827 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999994
+2025-12-05 20:50:18.633 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:18.663 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999995
+2025-12-05 20:50:20.709 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:20.726 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999995
+2025-12-05 20:50:21.357 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:21.376 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999995
+2025-12-05 20:50:21.988 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:22.007 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999995
+2025-12-05 20:50:23.879 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:23.896 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999994
+2025-12-05 20:50:24.654 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-05 20:50:24.670 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999995
+2025-12-06 09:04:29.371 | INFO     | app.api:predict_endpoint:13 - Prediction request: [1447.1, 1342.23, 1318.05, 1316.79, 1311.31, 1256.96]
+2025-12-06 09:04:29.405 | INFO     | app.api:predict_endpoint:15 - Prediction result: 6.222999999999995
+2025-12-06 09:04:36.379 | INFO     | app.api:predict_endpoint:13 - Prediction request: [5.63, 5.42, 5.54, 5.43, 5.45, 5.39]
+2025-12-06 09:04:36.395 | INFO     | app.api:predict_endpoint:15 - Prediction result: 5.631999999999998
+2025-12-06 09:22:40.476 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 3.0, 2.0, 8.0, 87.81, 1.0]
+2025-12-06 09:22:40.502 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193096.26
+2025-12-06 09:23:21.724 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 4.0, 2.0, 8.0, 87.81, 1.0]
+2025-12-06 09:23:21.751 | INFO     | app.api:predict_endpoint:15 - Prediction result: 230069.38
+2025-12-06 09:23:41.092 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 8.0, 87.81, 1.0]
+2025-12-06 09:23:41.127 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193096.26
+2025-12-06 09:24:05.488 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 9.0, 87.81, 1.0]
+2025-12-06 09:24:05.507 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193096.26
+2025-12-06 09:24:06.235 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 9.0, 87.81, 1.0]
+2025-12-06 09:24:06.252 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193096.26
+2025-12-06 09:24:11.546 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 10.0, 87.81, 1.0]
+2025-12-06 09:24:11.562 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193128.12
+2025-12-06 09:24:13.188 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 10.0, 87.81, 1.0]
+2025-12-06 09:24:13.206 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193128.12
+2025-12-06 09:24:28.833 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 1.0, 87.81, 1.0]
+2025-12-06 09:24:28.848 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193023.36
+2025-12-06 09:24:30.106 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 2.0, 1.0, 87.81, 1.0]
+2025-12-06 09:24:30.123 | INFO     | app.api:predict_endpoint:15 - Prediction result: 193023.36
+2025-12-06 09:24:50.636 | INFO     | app.api:predict_endpoint:13 - Prediction request: [60.0, 2.0, 2.0, 1.0, 87.81, 1.0]
+2025-12-06 09:24:50.653 | INFO     | app.api:predict_endpoint:15 - Prediction result: 261710.5
+2025-12-06 09:25:16.302 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 1.0, 1.0, 87.81, 1.0]
+2025-12-06 09:25:16.318 | INFO     | app.api:predict_endpoint:15 - Prediction result: 180475.26
+2025-12-06 09:25:52.113 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 1.0, 1.0, 90.0, 1.0]
+2025-12-06 09:25:52.131 | INFO     | app.api:predict_endpoint:15 - Prediction result: 180475.26
+2025-12-06 09:25:54.590 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 2.0, 1.0, 1.0, 90.0, 1.0]
+2025-12-06 09:25:54.606 | INFO     | app.api:predict_endpoint:15 - Prediction result: 180475.26
+2025-12-06 09:26:10.837 | INFO     | app.api:predict_endpoint:13 - Prediction request: [70.0, 4.0, 1.0, 1.0, 90.0, 1.0]
+2025-12-06 09:26:10.858 | INFO     | app.api:predict_endpoint:15 - Prediction result: 286275.56
+2025-12-06 09:26:25.234 | INFO     | app.api:predict_endpoint:13 - Prediction request: [70.0, 4.0, 2.0, 1.0, 90.0, 1.0]
+2025-12-06 09:26:25.253 | INFO     | app.api:predict_endpoint:15 - Prediction result: 298699.12
+2025-12-06 09:26:47.225 | INFO     | app.api:predict_endpoint:13 - Prediction request: [70.0, 4.0, 2.0, 11.0, 90.0, 1.0]
+2025-12-06 09:26:47.242 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:27:00.035 | INFO     | app.api:predict_endpoint:13 - Prediction request: [70.0, 4.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:27:00.052 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:30:57.795 | INFO     | app.api:predict_endpoint:13 - Prediction request: [80.0, 5.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:30:57.811 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:30:59.065 | INFO     | app.api:predict_endpoint:13 - Prediction request: [80.0, 5.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:30:59.082 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:06.361 | INFO     | app.api:predict_endpoint:13 - Prediction request: [100.0, 5.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:06.380 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:07.046 | INFO     | app.api:predict_endpoint:13 - Prediction request: [100.0, 5.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:07.064 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:11.523 | INFO     | app.api:predict_endpoint:13 - Prediction request: [80.0, 5.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:11.552 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:20.885 | INFO     | app.api:predict_endpoint:13 - Prediction request: [80.0, 4.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:20.902 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:25.368 | INFO     | app.api:predict_endpoint:13 - Prediction request: [90.0, 4.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:25.386 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:31.549 | INFO     | app.api:predict_endpoint:13 - Prediction request: [120.0, 4.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:31.569 | INFO     | app.api:predict_endpoint:15 - Prediction result: 304056.62
+2025-12-06 09:31:36.325 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 4.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:36.353 | INFO     | app.api:predict_endpoint:15 - Prediction result: 235522.22
+2025-12-06 09:31:40.972 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 3.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:40.989 | INFO     | app.api:predict_endpoint:15 - Prediction result: 198584.78
+2025-12-06 09:31:45.579 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 1.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:45.597 | INFO     | app.api:predict_endpoint:15 - Prediction result: 122839.02
+2025-12-06 09:31:46.811 | INFO     | app.api:predict_endpoint:13 - Prediction request: [50.0, 1.0, 2.0, 11.0, 87.81, 1.0]
+2025-12-06 09:31:46.829 | INFO     | app.api:predict_endpoint:15 - Prediction result: 122839.02
